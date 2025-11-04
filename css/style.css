@@ -1,0 +1,180 @@
+:root{
+    --black: #2d2d2d;
+    --white: #fff;
+    --green: #009379;
+    --red: #ff6250;
+    --pink: #f3afa8;
+    --grey: #a1a1a1;
+    --yellow: #f7d684;
+    --blue: #377dff;
+    --font-family: "Epilogue", sans-serif;
+    --second-family: "Mulish", sans-serif;
+    --third-family: "Caveat", sans-serif;
+}
+* {
+    margin: 0;
+    padding: 1px 1px 0 0;
+}
+body {
+    background-color: rgb(255, 255, 255)
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.row ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+    font-family: var(--font-family);
+}
+.row li a{
+    text-decoration: none;
+    color: #2d2d2d;
+    font-weight: 400;
+}
+.row :hover>a{
+    color: var(--red);
+    font-weight: 600;
+    transition: 0.4s;
+}
+.row button {
+  background-color: var(--black);
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--white);
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.row button:hover {
+  background-color: var(--green);
+}
+.container{
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+.container .left{
+    color: var(--black);
+    font-family: var(--font-family);
+    font-size: larger;
+    padding: 10px;
+}
+.container .left button{
+    background-color: var(--black);
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--white);
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.left button:hover {
+    background-color: var(--green);
+}
+.carousel{
+    margin: auto;
+    width: 90%;
+    display: flex;
+    overflow-x: auto;
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+.group{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    animation: spin 10s infinite linear;
+    padding-right: 100px;
+}
+.card{
+    flex: 0 0 5px;
+    height: 5px;
+    padding: 50px;
+    border-radius: 10px;
+    align-content: center;
+}
+@keyframes spin{
+    from{translate: 0;}
+    to{translate: -100%;}
+}
+
+
+
+h2{
+    display: flex;
+    justify-content: center;
+    font-family: var(--third-family);
+    font-size: large;
+    font-weight: 500;
+    color: var(--black);
+}
+h2:hover{
+    color: var(--blue);
+    font-weight: 900;
+    transition: 0.4s;
+}
+.project{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px;
+    font-family: var(--second-family);
+}
+.project p :hover {
+
+    color: #ff6250;
+    font-weight: 900;
+    transition: 0.4s;
+}
+.icon1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+}
+.para{
+    color: var(--black);
+    font-family: var(--font-family);
+    font-size: medium;
+    padding: 10px;
+}
+.icon2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+}
+.icon3{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+}
+.icon4{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+}
+.full{
+    max-width: 1000px;
+    gap: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
